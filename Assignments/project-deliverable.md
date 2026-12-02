@@ -72,8 +72,8 @@ Create a PDF of your reflection, and submit it to Canvas, under the assignment "
 Here are the deadlines for all of the project deliverables:
 * Final Implementation (deployed site and code with all tests): Friday Dec 4th at 5pm ET
 * Final Report: Friday Dec 4th at 5pm ET
-* Poster/flier: The last day of your section's demos/presentations, Friay Dec 11th at 5pm ET
-* Copy of Presentation/Demo: The last day of your section's demos/presentations, Friay Dec 11th at 5pm ET 
+* Poster/flier: The last day of your section's demos/presentations (at 5pm ET)
+* Copy of Presentation/Demo: The last day of your section's demos/presentations, (at 5pm ET) 
 * Individual Reflection: The last day of your section's demos/presentations, Monday Dec 14th at 5pm ET
 
 **Please note that the filenames for any group submission must include your group number (e.g., project_report_group101_SomeProjectName.pdf).**
