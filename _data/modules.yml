@@ -54,10 +54,10 @@ mod13:
   page: /modules/13-security
 mod14:
   name: Principles for Cloud Deployment
-  page: 
+  page: /modules/14-cloud-infrastructure
 mod15:
   name: Ethics and Equity in SE
-  page: 
+  page: /modules/15-ethics
 ai:
   name: Coding with AI  
   page: /modules/16a-ai
@@ -65,7 +65,7 @@ advanced:
   name: Advanced Topics in SE
 opensource:
   name: Open Source
-  page: 
+  page: /modules/16-open-source
 dependency:
   name: Dependency Management
   page: 
