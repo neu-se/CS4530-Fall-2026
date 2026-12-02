@@ -59,7 +59,7 @@ mod15:
   name: Ethics and Equity in SE
   page: /modules/15-ethics
 ai:
-  name: Coding with AI  
+  name: Responsible AI  
   page: /modules/16a-ai
 advanced:
   name: Advanced Topics in SE
